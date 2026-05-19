@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<elementos>
+    <elemento>
+        <nome>Hidrogênio</nome>
+        <simbolo>H</simbolo>
+        <numero_atomico>1</numero_atomico>
+    </elemento>
+
+    <elemento>
+        <nome>Oxigênio</nome>
+        <simbolo>O</simbolo>
+        <numero_atomico>8</numero_atomico>
+    </elemento>
+</elementos>
